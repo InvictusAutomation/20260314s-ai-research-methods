@@ -73,3 +73,15 @@ npx @orchestra-research/ai-research-skills
 - Zotero - 文献管理
 - Obsidian - 知识管理
 - Notion - 科研笔记
+
+---
+
+## 🗺️ o-data-map
+
+科研数据可视化工具（待补充具体信息）
+
+### 数据地图工具
+
+| 工具 | 说明 |
+|------|------|
+| o-data-map | 数据可视化地图 |
